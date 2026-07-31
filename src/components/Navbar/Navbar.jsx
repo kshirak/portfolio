@@ -1,6 +1,7 @@
+import { FaMoon, FaSun } from "react-icons/fa";
 import "./Navbar.css";
 
-function Navbar() {
+function Navbar({ theme, onToggleTheme }) {
   return (
     <nav className="navbar">
       <div className="logo">
@@ -15,6 +16,11 @@ function Navbar() {
         <li><a href="#contact">Contact</a></li>
       </ul>
 
+      <div className="nav-actions">
+        <button className="theme-toggle" onClick={onToggleTheme} aria-label="Toggle theme">
+          {theme === "light" ? <FaMoon /> : <FaSun />}
+        </button>
+
         <a
           href="public/resume.pdf"
           download="Resume.pdf"
@@ -22,6 +28,7 @@ function Navbar() {
         >
           Download Resume
         </a>
+      </div>
     </nav>
   );
 }

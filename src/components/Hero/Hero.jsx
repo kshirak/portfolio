@@ -1,5 +1,5 @@
 import "./Hero.css";
-import profile from "../../assets/images/pp.jpeg";
+import profile from "../../assets/images/pp.png";
 
 function Hero() {
   return (
